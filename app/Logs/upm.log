@@ -1,0 +1,12 @@
+[2026-11-04T17:23:09.649Z][INFO] Command-line: E:\\unity\\6000.5.6f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 3096 --ipc-path Unity-Upm-3096 -l 2 --log-file 'E:\\test\\projects\\fight untill satisfy/app/Logs/upm.log'
+[2026-11-04T17:23:09.710Z][INFO] IPC server started (IPC path=Unity-Upm-3096).
+[2026-11-04T17:23:09.710Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-3096.
+[2026-11-04T17:23:13.067Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-04T17:23:13.090Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-04T17:23:13.750Z][INFO] project:list-packages --> 200 (683 ms)
+[2026-11-04T17:23:14.161Z][INFO] project:list-packages --> 200 (1071 ms)
+[2026-11-04T17:23:26.796Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-04T17:23:26.857Z][INFO] project:list-packages --> 200 (61 ms)

@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "steps": [
+        {
+            "step": "move",
+            "passed": true,
+            "detail": "walked 1.9 m forward"
+        },
+        {
+            "step": "act",
+            "passed": true,
+            "detail": "punched 3 times, 1 hit"
+        },
+        {
+            "step": "hud",
+            "passed": true,
+            "detail": "health bar, wave complete bar, combo counter, and special meter are drawn"
+        },
+        {
+            "step": "face_customizer",
+            "passed": true,
+            "detail": "Photo picker, circular crop tool, expression warps (Angry/Hurt/Dizzy/Victory), and Player & Rival face slots active"
+        }
+    ]
+}

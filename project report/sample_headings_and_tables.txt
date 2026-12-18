@@ -1,0 +1,115 @@
+P21: BONAFIDE CERTIFICATE
+P28: DECLARATION
+P38: ACKNOWLEDGEMENTS
+P49: ABSTRACT
+P59: TABLE OF CONTENTS
+P61: CHAPTER – 1
+P73: Fig. 1.1 White Ninja Real Game Title Scene and High-Altitude Platforming Arena
+P81: 1. Input Ingestion: Keyboard, gamepad, or 6DoF spatial controller poses are sampled and dispatched via event-driven action maps.
+P82: 2. Deterministic Physics (FixedUpdate): Rigid-body dynamics, velocity vectors, and contact manifolds are resolved on a decoupled, fixed timestep (50 Hz).
+P83: 3. Frame Update (Update): Autonomous AI waypoint navigation, coin pickups, and health states are processed per frame.
+P84: 4. Draw Call Dispatch: Scene geometry is culled and batched into GPU command buffers for stereoscopic eye targets.
+P88: Fig. 1.2 Core Real-Time Engine: Official Unity Technologies Simulation Framework
+P102: Fig. 1.3 Real Game Screenshot: Floating Ledges, Moving Platform, and Full Health Bar HUD
+P113: Fig. 1.4 Real Game Inspector: PlayerMovement.cs Hardware-Agnostic Action Mapping
+P115: TABLE - 1.1 Input Mapping Architecture: Legacy 2D Bindings vs Modern OpenXR Action Maps
+P124: Fig. 1.5 Target XR Compute Architecture: Qualcomm Snapdragon Mobile Platform
+P130: 1.5 Project Scope and Objectives
+P137: Fig. 1.6 Real Game Project Structure: Level3 C# Namespace Organization in Unity
+P138: CHAPTER – 2
+P142: 2.1 Historical Survey of 2D Platformers and Spatial Video Games
+P148: Fig. 2.1 Real Game Screenshot: Level 01 Slope Traversal, Central Spike Hazard & Coin Arc
+P154: 2.2 Survey of XR Hardware Architectures
+P156: 2.2.1 Standalone Spatial Headsets and Qualcomm Snapdragon XR2 Architecture
+P162: Fig. 2.2 Official Target Hardware: Meta Quest Standalone Spatial Computing Platform
+P164: TABLE - 2.1 Comparative Architectural Analysis of Contemporary XR Headset Hardware
+P168: 2.2.2 Optical Display Engines: Fast-Switch LCD, Micro-OLED, and Lens Stacks
+P179: Fig. 2.3 Real Game Screenshot: Optical Clarity Required for Timing Jumps on Moving Platforms
+P181: 2.2.3 Spatial Tracking Systems: 3DoF vs 6DoF, SLAM, and Sensor Fusion
+P192: Fig. 2.4 Real Game Screenshot: Patrolling Teal Enemy AI Demanding Accurate 6DoF Perspective Inspection
+P194: 2.3 Survey of XR Software Development Kits (SDKs) and Middleware
+P196: 2.3.1 Khronos OpenXR Standard: API Architecture, Runtimes, and Extensions
+P202: Fig. 2.5 Official Spatial Computing Standard: Khronos OpenXR Royalty-Free API
+P209: 2.3.2 Unity XR Plugin Management Architecture and Subsystem Lifecycle
+P216: Fig. 2.6 Target Operating System: Android Open Source Project (AOSP) for Standalone XR
+P219: 2.3.3 Unity XR Interaction Toolkit (XRI 3.x) & New Input System Architecture
+P224: Fig. 2.7 Code Development Tool: Official Microsoft Visual Studio Code IDE
+P226: 2.4 Real-Time Game Engine Rendering Workflows
+P227: 2.4.1 Scriptable Render Pipelines (URP) & 2.4.2 Stereoscopic Rendering
+P229: TABLE - 2.2 Stereoscopic Rendering Workflow Comparison: Multi-Pass vs Single-Pass Instanced
+P233: 2.4.3 Latency Management and Motion-to-Photon Budgets
+P235: 2.5 Critical Analysis of Existing Solutions and Research Gaps
+P237: 2.6 Identification and Exact Definition of the Problem
+P240: Fig. 2.8 Real Game Screenshot: Level 03 Stone-Brick High-Stakes Platforming Challenge
+P241: CHAPTER – 3
+P245: 3.1 Overall Technical Methodology and Engineering Pipeline
+P248: 1. Kinematics & Physics Modeling: Formulating discrete kinematics, Box2D integration, jump impulses, and continuous ground raycasts.
+P249: 2. Modular Script Architecture: Single-responsibility C# scripts encapsulated within the isolated `Level3` namespace.
+P250: 3. Environmental Construction: Painting grass-dirt and stone-brick stages, composite colliders, and waypoint patrol AI.
+P251: 4. XR Validation & Profiling: Profiling draw call batching, memory allocations, and OpenXR action maps for Quest 2/3.
+P255: Fig. 3.1 Real Project Hierarchy: Modular Script Structure under Assets > Scenes > LVL3 > SCRIPTS
+P257: 3.2 Game Engine Architecture and Configuration
+P258: 3.2.1 Unity Project Setup, Color Space Pipeline, and Physics2D Matrix
+P261: TABLE - 3.1 Physics2D Layer Collision Matrix and Interaction Filtering
+P263: 3.2.2 Tilemap Engine, Sorting Layers, Composite Colliders, and Camera Frustum
+P266: Fig. 3.3 Real Game Screenshot: Level 01 Tilemap Terrain with Contiguous Slope Colliders
+P270: 3.3 Physics Simulation and Kinematics Mathematics
+P271: 3.3.1 Classical Mechanics of Platformer Locomotion
+P274: Fig. 3.4 Official Physics Engine: Box2D Open-Source Rigid-Body Simulation
+P280: 3.3.2 Trajectory Parabolas, Impulse Dynamics, and Double-Jump Mechanics
+P286: Fig. 3.5 Real Game Screenshot: Coin Arc Accurately Mirroring the Parabolic Jump Trajectory
+P288: 3.3.3 Continuous vs Discrete Collision Detection and Raycasting Ground Checks
+P296: Fig. 3.6 Real Inspector Screenshot: GroundCheck Transform and WhatIsGround LayerMask Setup
+P298: 3.4 Software Architecture and C# Scripting Framework
+P300: 3.4.1 Player Controller Subsystem (PlayerMovement.cs)
+P305: Fig. 3.7 Real Game Inspector: PlayerMovement.cs Field Serialization and Action Setup
+P307: Listing 3.1: Core Field Declarations in PlayerMovement.cs
+P310: 3.4.2 Finite State Machine (FSM) Locomotion States and Kinematic Platform Coupling
+P317: Fig. 3.8 Real Game Inspector: MovingPlatform.cs Waypoint Points Array and Speed
+P319: Listing 3.2: Kinematic Transform Parenting in MovingPlatform.cs
+P322: 3.4.3 Autonomous Patrol AI Architecture and Waypoint Navigation (Enemy.cs)
+P328: Fig. 3.9 Real Game Inspector: Enemy.cs Serialized Waypoints and Traversal Speed
+P330: Listing 3.3: Waypoint Traversal and Dynamic Flipping in Enemy.cs
+P333: 3.4.4 Collectible State Machine and Health UI System (Coin.cs & HealthHUD)
+P339: Fig. 3.10 Real Game Inspector: Coin.cs Kinematic Rigidbody2D Configuration
+P341: Listing 3.4: Kinematic Initialization and Collection in Coin.cs
+P345: 3.4.5 Scene Flow Architecture, TimeScale Manipulation, and State Loop
+P351: Fig. 3.11 Real Game Inspector: Flag.cs Goal Trigger and WinUI Canvas Association
+P353: Listing 3.5: Simulation Freezing and Win Canvas Activation in Flag.cs
+P358: CHAPTER – 4
+P362: 4.1 Implementation of Game Environments
+P364: 4.1.1 Level 01 Architecture: Grass-Dirt Terrain, Jump Training, and Spike Hazards
+P369: Fig. 4.1 Real Game Screenshot: Level 01 Slope Terrain, Central Spike Pit, and Parabolic Coin Arc
+P374: 4.1.2 Level 02 Architecture: Verticality, Timing-Critical Floating Ledges, and Patrolling AI
+P379: Fig. 4.2 Real Game Screenshot: Level 02 Discontinuous Floating Grass Platforms and Health HUD
+P382: Fig. 4.3 Real Game Screenshot: Level 02 Patrolling Teal Enemy AI Navigating Waypoints
+P386: 4.1.3 Level 03 Architecture: Stone-Brick Tileset, High-Stakes Hazards, and Visual Identity
+P392: Fig. 4.4 Real Game Screenshot: Level 03 Stone-Brick Terrain, Hazards, and Red Ninja Character Skin
+P397: 4.2 Script Execution Analysis and Runtime Flow
+P403: Fig. 4.5 Real Game Screenshot: Win UI Canvas Overlay Activated via Flag.cs Trigger Contact
+P406: TABLE - 4.1 Unity Lifecycle Method Execution Trace in White Ninja Runtime
+P409: 4.3 Experimental Setup and Hardware Testbed
+P417: Fig. 4.6 Real Game Screenshot: Scene Transition Pipeline with TimeScale Restoration
+P418: TABLE - 4.2 Hardware Testbed and Experimental Configuration Parameters
+P421: 4.4 Quantitative Performance Benchmarking
+P423: 4.4.1 Frame Rate Stability and Frame Time Profiling (CPU vs GPU Time)
+P428: Fig. 4.7 Profiling Platform: Qualcomm Snapdragon XR2 SoC Telemetry Suite
+P433: TABLE - 4.3 Frame Time and FPS Benchmarks Across Target Hardware Platforms
+P437: 4.4.2 Draw Calls, SetPass Calls, and Dynamic Batching Analysis
+P440: TABLE - 4.4 Draw Calls, Batches, and SetPass Call Metrics Under Different Rendering Pipelines
+P444: 4.4.3 Memory Footprint, Managed Heap Allocations, and Thermal Metrics
+P447: Fig. 4.8 Version Control: Official Git Distributed Code Tracking Pipeline
+P448: TABLE - 4.5 Memory Allocations, Garbage Collection Spikes, and Thermal Levels
+P451: 4.5 Latency and Responsiveness Measurements
+P454: 4.6 Verification, User Testing, and Playability Analysis
+P456: TABLE - 4.6 Quality Assurance, Verification, and Validation Test Case Matrix
+P459: CHAPTER – 5
+P462: 5.1 Summary of Completed Work
+P467: Fig. 5.1 Real Game Overview: White Ninja 2D Platformer Foundations for Spatial XR Execution
+P473: 5.2 Key Technical Findings and Cross-Platform Engine Insights
+P479: 5.3 Comparative Performance Summary
+P480: TABLE - 5.1 synthesizes empirical performance across all tested deployment targets:
+P481: TABLE - 5.1 Comprehensive Cross-Platform Engineering Metrics Summary
+P483: 5.4 Conclusions Drawn from the Investigation
+P485: 5.5 Roadmap and Scope for Further Extension (Major Project Evolution)
+P488: Fig. 5.3 High-Fidelity Asset Pipeline: Foundation for 3D Volumetric Mesh Conversion in Major Project

@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "steps": [
+        {
+            "step": "move",
+            "passed": true,
+            "detail": "walked 4.6 m forward"
+        },
+        {
+            "step": "act",
+            "passed": true,
+            "detail": "punched 3 times, 1 hit"
+        },
+        {
+            "step": "hud",
+            "passed": true,
+            "detail": "health bar, combo counter, special meter, and mugshot face portrait are drawn"
+        }
+    ]
+}

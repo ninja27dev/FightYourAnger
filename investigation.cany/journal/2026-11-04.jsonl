@@ -1,0 +1,118 @@
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T08:46:31Z","tool":"project_pins_list","ts":1793781991}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T08:56:57Z","tool":"project_pins_list","ts":1793782617}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T08:56:59Z","tool":"project_pins_list","ts":1793782619}
+{"caller":"ui","duration_ms":2034,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T08:57:01Z","tool":"project_play","ts":1793782621}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T08:59:19Z","tool":"project_pins_list","ts":1793782759}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T08:59:21Z","tool":"project_pins_list","ts":1793782761}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:00:39Z","tool":"project_pins_list","ts":1793782839}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:18:09Z","tool":"project_pins_list","ts":1793783889}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:27:08Z","tool":"project_pins_list","ts":1793784428}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:29:23Z","tool":"project_pins_list","ts":1793784563}
+{"caller":"ui","duration_ms":2040,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T09:29:25Z","tool":"project_play","ts":1793784565}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:30:56Z","tool":"project_pins_list","ts":1793784656}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:30:59Z","tool":"project_pins_list","ts":1793784659}
+{"caller":"ui","duration_ms":2029,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T09:31:01Z","tool":"project_play","ts":1793784661}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:31:18Z","tool":"project_pins_list","ts":1793784678}
+{"caller":"ui","duration_ms":2033,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T09:31:21Z","tool":"project_play","ts":1793784681}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:33:15Z","tool":"project_pins_list","ts":1793784795}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:35:33Z","tool":"project_pins_list","ts":1793784933}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:36:57Z","tool":"project_pins_list","ts":1793785017}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:43:10Z","tool":"project_pins_list","ts":1793785390}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:52:57Z","tool":"project_pins_list","ts":1793785977}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:53:04Z","tool":"project_pins_list","ts":1793785984}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:53:11Z","tool":"project_pins_list","ts":1793785991}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:53:12Z","tool":"project_pins_list","ts":1793785992}
+{"caller":"ui","duration_ms":2030,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T09:53:21Z","tool":"project_play","ts":1793786001}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:54:34Z","tool":"project_pins_list","ts":1793786074}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:55:14Z","tool":"project_pins_list","ts":1793786114}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T09:55:16Z","tool":"project_pins_list","ts":1793786116}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:02:11Z","tool":"project_pins_list","ts":1793786531}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:02:39Z","tool":"project_pins_list","ts":1793786559}
+{"caller":"ui","duration_ms":2035,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T10:02:42Z","tool":"project_play","ts":1793786562}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:03:35Z","tool":"project_pins_list","ts":1793786615}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:04:37Z","tool":"project_pins_list","ts":1793786677}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:11:37Z","tool":"project_pins_list","ts":1793787097}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:11:44Z","tool":"project_pins_list","ts":1793787104}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:12:21Z","tool":"project_pins_list","ts":1793787141}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:12:23Z","tool":"project_pins_list","ts":1793787143}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:15:41Z","tool":"project_pins_list","ts":1793787341}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:16:31Z","tool":"project_pins_list","ts":1793787391}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:16:33Z","tool":"project_pins_list","ts":1793787393}
+{"caller":"ui","duration_ms":2034,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T10:16:35Z","tool":"project_play","ts":1793787395}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:17:09Z","tool":"project_pins_list","ts":1793787429}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:17:31Z","tool":"project_pins_list","ts":1793787451}
+{"caller":"ui","duration_ms":2052,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T10:17:33Z","tool":"project_play","ts":1793787453}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:21:34Z","tool":"project_pins_list","ts":1793787694}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:23:49Z","tool":"project_pins_list","ts":1793787829}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:35:01Z","tool":"project_pins_list","ts":1793788501}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:35:05Z","tool":"project_pins_list","ts":1793788505}
+{"caller":"ui","duration_ms":2028,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T10:35:07Z","tool":"project_play","ts":1793788507}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:36:44Z","tool":"project_pins_list","ts":1793788604}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:37:05Z","tool":"project_pins_list","ts":1793788625}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:37:06Z","tool":"project_pins_list","ts":1793788626}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:40:04Z","tool":"project_pins_list","ts":1793788804}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:43:54Z","tool":"project_pins_list","ts":1793789034}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:44:01Z","tool":"project_pins_list","ts":1793789041}
+{"caller":"ui","duration_ms":3,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:44:11Z","tool":"project_pins_list","ts":1793789051}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:44:11Z","tool":"project_pins_list","ts":1793789051}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:44:14Z","tool":"project_pins_list","ts":1793789054}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:52:11Z","tool":"project_pins_list","ts":1793789531}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:52:18Z","tool":"project_pins_list","ts":1793789538}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:52:25Z","tool":"project_pins_list","ts":1793789545}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:52:26Z","tool":"project_pins_list","ts":1793789546}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:52:46Z","tool":"project_pins_list","ts":1793789566}
+{"caller":"ui","duration_ms":2038,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T10:52:48Z","tool":"project_play","ts":1793789568}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:53:22Z","tool":"project_pins_list","ts":1793789602}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:53:32Z","tool":"project_pins_list","ts":1793789612}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:54:25Z","tool":"project_pins_list","ts":1793789665}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:54:36Z","tool":"project_pins_list","ts":1793789676}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:54:37Z","tool":"project_pins_list","ts":1793789677}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:58:09Z","tool":"project_pins_list","ts":1793789889}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:58:15Z","tool":"project_pins_list","ts":1793789895}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:58:22Z","tool":"project_pins_list","ts":1793789902}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T10:58:23Z","tool":"project_pins_list","ts":1793789903}
+{"caller":"ui","duration_ms":2033,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T11:11:29Z","tool":"project_play","ts":1793790689}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T11:11:56Z","tool":"project_pins_list","ts":1793790716}
+{"caller":"ui","duration_ms":2029,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T11:12:07Z","tool":"project_play","ts":1793790727}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T11:12:13Z","tool":"project_pins_list","ts":1793790733}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:11:53Z","tool":"project_pins_list","ts":1793808713}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:12:18Z","tool":"project_pins_list","ts":1793808738}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:12:33Z","tool":"project_pins_list","ts":1793808753}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:40:23Z","tool":"project_pins_list","ts":1793810423}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:40:27Z","tool":"project_pins_list","ts":1793810427}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:40:29Z","tool":"project_pins_list","ts":1793810429}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:40:32Z","tool":"project_pins_list","ts":1793810432}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:47:27Z","tool":"project_pins_list","ts":1793810847}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:48:07Z","tool":"project_pins_list","ts":1793810887}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:48:09Z","tool":"project_pins_list","ts":1793810889}
+{"caller":"ui","duration_ms":2144,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T16:48:14Z","tool":"project_play","ts":1793810894}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:48:32Z","tool":"project_pins_list","ts":1793810912}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:48:32Z","tool":"project_pins_list","ts":1793810912}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T16:51:04Z","tool":"project_pins_list","ts":1793811064}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:00:04Z","tool":"project_pins_list","ts":1793811604}
+{"caller":"ui","duration_ms":162,"kind":"tool_call","ok":true,"params":{"project":"E:\\test\\projects\\fight untill satisfy"},"time":"2026-11-04T17:00:05Z","tool":"project_build_finish","ts":1793811605}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:00:15Z","tool":"project_pins_list","ts":1793811615}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:00:18Z","tool":"project_pins_list","ts":1793811618}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:07:30Z","tool":"project_pins_list","ts":1793812050}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:07:53Z","tool":"project_pins_list","ts":1793812073}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:08:22Z","tool":"project_pins_list","ts":1793812102}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:08:29Z","tool":"project_pins_list","ts":1793812109}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:13:47Z","tool":"project_pins_list","ts":1793812427}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:14:15Z","tool":"project_pins_list","ts":1793812455}
+{"caller":"ui","duration_ms":20,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:14:15Z","tool":"project_pins_list","ts":1793812455}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:22:48Z","tool":"project_pins_list","ts":1793812968}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:23:46Z","tool":"project_pins_list","ts":1793813026}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:24:22Z","tool":"project_pins_list","ts":1793813062}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:27:55Z","tool":"project_pins_list","ts":1793813275}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:33:48Z","tool":"project_pins_list","ts":1793813628}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:33:57Z","tool":"project_pins_list","ts":1793813637}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:35:58Z","tool":"project_pins_list","ts":1793813758}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:37:08Z","tool":"project_pins_list","ts":1793813828}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:42:58Z","tool":"project_pins_list","ts":1793814178}
+{"caller":"ui","duration_ms":39,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:49:32Z","tool":"project_pins_list","ts":1793814572}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:53:57Z","tool":"project_pins_list","ts":1793814837}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T17:54:03Z","tool":"project_pins_list","ts":1793814843}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T18:59:44Z","tool":"project_pins_list","ts":1793818784}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T18:59:58Z","tool":"project_pins_list","ts":1793818798}
+{"caller":"ui","duration_ms":2,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T18:59:59Z","tool":"project_pins_list","ts":1793818799}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-04T19:00:39Z","tool":"project_pins_list","ts":1793818839}
